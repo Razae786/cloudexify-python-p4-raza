@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python Project 4",
+        "priority": "High",
+        "category": "Study",
+        "due_date": "2026-08-30",
+        "status": "Pending",
+        "created": "2026-08-30 09:00"
+    },
+    {
+        "id": 2,
+        "title": "Prepare GitHub Submission README",
+        "priority": "High",
+        "category": "Study",
+        "due_date": "2026-08-31",
+        "status": "Pending",
+        "created": "2026-08-30 09:30"
+    },
+    {
+        "id": 3,
+        "title": "Review Month 1 Expense Tracker",
+        "priority": "Medium",
+        "category": "Study",
+        "due_date": "2026-08-25",
+        "status": "Done",
+        "created": "2026-08-20 14:00"
+    },
+    {
+        "id": 4,
+        "title": "Grocery Shopping & Meal Prep",
+        "priority": "Low",
+        "category": "Personal",
+        "due_date": "2026-09-02",
+        "status": "Pending",
+        "created": "2026-08-30 11:15"
+    },
+    {
+        "id": 5,
+        "title": "Submit Internship Documentation",
+        "priority": "High",
+        "category": "Work",
+        "due_date": "2026-09-05",
+        "status": "Pending",
+        "created": "2026-08-30 12:00"
+    }
+]
