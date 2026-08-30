@@ -5,10 +5,10 @@
 ---
 
 ## 📌 Student Details
-- **Student Name:** *[Your Name]*
+- **Student Name:** Raza
 - **Registration Number:** *[CX-2026-XXXX]*
 - **Project Submission:** Month 2 — Final Project (Project 4)
-- **Repository Name:** `cloudexify-python-p4-yourname`
+- **Repository Name:** `cloudexify-python-p4-raza`
 
 ---
 
@@ -142,15 +142,15 @@ Completion    : 20%
 
 | Month | Project | Description | GitHub Repository Link |
 | :--- | :--- | :--- | :--- |
-| **Month 1** | **Project 1: Expense Tracker** | Personal finance CLI tool with category breakdowns | `https://github.com/yourusername/cloudexify-python-p1-expense-tracker` |
-| **Month 1** | **Project 2: Grade Management System** | Student grading calculation & report generator | `https://github.com/yourusername/cloudexify-python-p2-grade-manager` |
-| **Month 2** | **Project 3: Quiz Game** | Timed interactive Python quiz application | `https://github.com/yourusername/cloudexify-python-p3-quiz-game` |
-| **Month 2** | **Project 4: To-Do List Manager** | Capstone task management CLI + Modern Web Dashboard | `https://github.com/yourusername/cloudexify-python-p4-todo-manager` |
+| **Month 1** | **Project 1: Expense Tracker** | Personal finance CLI tool with category breakdowns | `https://github.com/Razae786/cloudexify-python-p1-expense-tracker` |
+| **Month 1** | **Project 2: Grade Management System** | Student grading calculation & report generator | `https://github.com/Razae786/cloudexify-python-p2-grade-manager` |
+| **Month 2** | **Project 3: Quiz Game** | Timed interactive Python quiz application | `https://github.com/Razae786/cloudexify-python-p3-quiz-game` |
+| **Month 2** | **Project 4: To-Do List Manager** | Capstone task management CLI + Modern Web Dashboard | `https://github.com/Razae786/cloudexify-python-p4-raza` |
 
 ---
 
 ## 📲 Submission Template
 WhatsApp PM Format:
 ```text
-[CX-2026-XXXX] Project 4 Done — https://github.com/yourusername/cloudexify-python-p4-todo-manager
+[CX-2026-XXXX] Project 4 Done — https://github.com/Razae786/cloudexify-python-p4-raza
 ```
